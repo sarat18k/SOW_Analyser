@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Secrets & local config
+.env
+.streamlit/secrets.toml
+
+# Runtime data (checklist cache, debug logs)
+data/*
+!data/.gitkeep
+
+# Logs & databases
+*.log
+*.db
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
